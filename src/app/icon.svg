@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="MR">
+  <rect width="32" height="32" fill="#f8f7f5"/>
+  <text
+    x="16"
+    y="17"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#0d0d0d"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="12"
+    font-weight="600"
+    letter-spacing="-0.06em"
+  >MR</text>
+</svg>
