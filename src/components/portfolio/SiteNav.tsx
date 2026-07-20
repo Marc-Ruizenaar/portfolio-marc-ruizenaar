@@ -54,22 +54,27 @@ export function SiteNav() {
 
         <ul id={menuId} className="nav-links">
           <li>
-            <a href="#about" onClick={closeMenu}>
+            <a href="/#about" onClick={closeMenu}>
               About
             </a>
           </li>
           <li>
-            <a href="#work" onClick={closeMenu}>
+            <a href="/#work" onClick={closeMenu}>
               Work
             </a>
           </li>
           <li>
-            <a href="#experience" onClick={closeMenu}>
+            <a href="/#experience" onClick={closeMenu}>
               Experience
             </a>
           </li>
           <li>
-            <a href="#contact" onClick={closeMenu}>
+            <Link href="/blog" onClick={closeMenu}>
+              Blog
+            </Link>
+          </li>
+          <li>
+            <a href="/#contact" onClick={closeMenu}>
               Contact
             </a>
           </li>

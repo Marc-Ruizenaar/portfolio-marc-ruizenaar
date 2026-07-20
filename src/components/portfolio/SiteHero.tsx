@@ -36,7 +36,7 @@ export function SiteHero() {
           <span className="hero-name-line">Ruizenaar</span>
         </h1>
         <p className="hero-tagline">
-          Frontend developer. Former agency owner, passionate about innovation and technology.
+          Frontend developer. Former agency owner, designer, and hackathon organizer.
         </p>
         <div className="hero-cta">
           <a href="#work" className="btn-primary">

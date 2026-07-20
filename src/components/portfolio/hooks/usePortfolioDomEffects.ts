@@ -77,7 +77,7 @@ export function usePortfolioDomEffects(
   }, [dotRef, ringRef]);
 
   useEffect(() => {
-    const hoverables = document.querySelectorAll('a, button, .tag, .project-row');
+    const hoverables = document.querySelectorAll('a, button, .tag, .project-row, .post-row');
     const onEnter = () => document.body.classList.add('cursor-hover');
     const onLeave = () => document.body.classList.remove('cursor-hover');
     hoverables.forEach((el) => {
@@ -142,7 +142,7 @@ export function usePortfolioDomEffects(
   }, []);
 
   useEffect(() => {
-    const rows = document.querySelectorAll<HTMLElement>('.project-row');
+    const rows = document.querySelectorAll<HTMLElement>('.project-row, .post-row');
     const cleanups: (() => void)[] = [];
 
     rows.forEach((row) => {

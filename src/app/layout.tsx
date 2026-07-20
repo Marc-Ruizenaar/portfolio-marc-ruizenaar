@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { DM_Mono, DM_Serif_Display } from 'next/font/google';
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/site';
 import './globals.css';
 
 const dmSerif = DM_Serif_Display({
@@ -16,9 +17,9 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Marc Ruizenaar — Frontend Developer',
-  description:
-    'Frontend developer. Former packaging designer and agency owner, building with Next.js, React, and modern web tech.',
+  metadataBase: new URL(SITE_URL),
+  title: `${SITE_NAME} — Frontend Developer`,
+  description: SITE_DESCRIPTION,
 };
 
 export default function RootLayout({

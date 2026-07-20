@@ -13,19 +13,21 @@ export function AboutSection() {
             Marc Ruizenaar <em>frontend developer</em>
           </h2>
           <p className="reveal">
-            Before diving into web development, I worked as a designer, mainly packaging design. Building a
-            website is a lot like designing a carton box: instead of folding it into shape, you assemble
-            pages so everything fits together seamlessly.
+            With experience as a business owner, designer, and developer, I&apos;ve worked on most parts of
+            agency projects, from the first meeting to delivery. I&apos;m used to talking to clients, running
+            a team, and writing code myself. This has given me the soft skills to lead conversations and run
+            events, and the hard skills to keep up with developers on real projects.
           </p>
           <div className="about-tags reveal">
             {[
               'React',
               'Next.js',
-              'JavaScript',
               'TypeScript',
               'Tailwind',
-              'WordPress',
               'Magento 2',
+              'Shopify',
+              'PHP',
+              'Supabase',
             ].map((tag) => (
               <span key={tag} className="tag">
                 {tag}
