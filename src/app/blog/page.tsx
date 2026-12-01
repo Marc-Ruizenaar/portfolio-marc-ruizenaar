@@ -6,7 +6,7 @@ import { AUTHOR, DEFAULT_OG_IMAGE } from '@/lib/site';
 import { blogIndexJsonLd } from '@/lib/structured-data';
 
 const BLOG_DESCRIPTION =
-  'Notes on frontend development, product decisions, and building useful interfaces.';
+  'Notes on AI tools, the docs teams trust, and the cost of getting either wrong.';
 
 export const metadata: Metadata = {
   title: 'Blog — Marc Ruizenaar',

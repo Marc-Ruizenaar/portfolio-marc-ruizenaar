@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useRef } from 'react';
+import { PROOF } from '@/data/profile';
 import { ArrowIcon } from './ArrowIcon';
 
 export function SiteHero() {
@@ -30,24 +31,32 @@ export function SiteHero() {
     >
       <div className="hero-noise" aria-hidden />
       <div className="hero-inner">
-        <p className="hero-eyebrow" aria-hidden />
+        <p className="hero-eyebrow">Technical Customer Success</p>
         <h1 className="hero-name">
           <span className="hero-name-line">Marc</span>
           <span className="hero-name-line">Ruizenaar</span>
         </h1>
         <p className="hero-tagline">
-          Frontend developer. Former agency owner, designer, and hackathon organizer.
+          I stay with the account after the contract is signed. Onboarding, adoption,
+          renewals, and the product conversations in between.
         </p>
         <div className="hero-cta">
-          <a href="#work" className="btn-primary">
-            View Work
+          <a href="#results" className="btn-primary">
+            See the accounts
             <ArrowIcon />
           </a>
+          <a href="#contact" className="btn-secondary">
+            Get in touch
+          </a>
         </div>
-      </div>
-      <div className="hero-scroll-hint">
-        <span>scroll</span>
-        <div className="scroll-line" />
+        <ul className="hero-proof">
+          {PROOF.map((item) => (
+            <li key={item.label}>
+              <span className="hero-proof-value">{item.value}</span>
+              <span className="hero-proof-label">{item.label}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

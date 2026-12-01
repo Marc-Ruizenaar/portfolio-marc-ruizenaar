@@ -8,9 +8,9 @@ export function ContactSection() {
       <div className="contact-inner">
         <div>
           <p className="section-label reveal">Contact</p>
-          <h2 className="contact-heading reveal">Let&apos;s connect!</h2>
+          <h2 className="contact-heading reveal">Tell me about the accounts.</h2>
           <p className="contact-sub reveal">
-            Whether you have a project in mind or just want to say hello — I&apos;d love to hear from you.
+            I take technical customer success roles. Remote works.
           </p>
           <div className="contact-links">
             <a href={MAILTO} className="contact-link reveal">

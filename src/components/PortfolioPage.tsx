@@ -1,13 +1,14 @@
 'use client';
 
 import { AboutSection } from './portfolio/AboutSection';
+import { ApproachSection } from './portfolio/ApproachSection';
 import { ContactSection } from './portfolio/ContactSection';
 import { ExperienceSection } from './portfolio/ExperienceSection';
 import { PortfolioShell } from './portfolio/PortfolioShell';
 import { MarqueeStrip } from './portfolio/MarqueeStrip';
+import { ResultsSection } from './portfolio/ResultsSection';
 import { SiteFooter } from './portfolio/SiteFooter';
 import { SiteHero } from './portfolio/SiteHero';
-import { WorkSection } from './portfolio/WorkSection';
 
 export function PortfolioPage() {
   return (
@@ -15,7 +16,8 @@ export function PortfolioPage() {
       <SiteHero />
       <MarqueeStrip />
       <AboutSection />
-      <WorkSection />
+      <ResultsSection />
+      <ApproachSection />
       <ExperienceSection />
       <ContactSection />
       <SiteFooter />

@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { ABOUT_TAGS } from '@/data/profile';
 
 export function AboutSection() {
   return (
@@ -10,25 +11,19 @@ export function AboutSection() {
         </div>
         <div className="about-content">
           <h2 className="reveal">
-            Marc Ruizenaar <em>frontend developer</em>
+            About me
           </h2>
           <p className="reveal">
-            With experience as a business owner, designer, and developer, I&apos;ve worked on most parts of
-            agency projects, from the first meeting to delivery. I&apos;m used to talking to clients, running
-            a team, and writing code myself. This has given me the soft skills to lead conversations and run
-            events, and the hard skills to keep up with developers on real projects.
+            I&apos;m a technical customer success manager. At Happy Horizon I look after some of the
+            largest Dutch e-commerce brands, on a book above €1M in ARR. The platforms are live. I own
+            the relationship, the next scope of work, and whether they keep getting value.
+          </p>
+          <p className="reveal">
+            Before that I ran customer success for Cursor across digital agencies in the Benelux,
+            €500K+ ARR and more than 1,000 developer seats.
           </p>
           <div className="about-tags reveal">
-            {[
-              'React',
-              'Next.js',
-              'TypeScript',
-              'Tailwind',
-              'Magento 2',
-              'Shopify',
-              'PHP',
-              'Supabase',
-            ].map((tag) => (
+            {ABOUT_TAGS.map((tag) => (
               <span key={tag} className="tag">
                 {tag}
               </span>

@@ -1,5 +1,5 @@
 import type { Post } from '@/data/posts';
-import { AUTHOR, SITE_NAME, absoluteUrl } from '@/lib/site';
+import { AUTHOR, SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from '@/lib/site';
 
 type JsonLd = Record<string, unknown>;
 
@@ -7,8 +7,22 @@ function personSchema(): JsonLd {
   return {
     '@type': 'Person',
     name: AUTHOR.name,
+    jobTitle: 'Technical Customer Success Manager',
     url: AUTHOR.url,
     email: AUTHOR.email,
+    telephone: '+31-6-28672650',
+    sameAs: ['https://nl.linkedin.com/in/marcruizenaar'],
+  };
+}
+
+export function profileJsonLd(): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    name: `${SITE_NAME} — Technical Customer Success Manager`,
+    description: SITE_DESCRIPTION,
+    url: AUTHOR.url,
+    mainEntity: personSchema(),
   };
 }
 
@@ -51,7 +65,7 @@ export function blogIndexJsonLd(posts: Post[]): JsonLd {
     '@type': 'Blog',
     name: `${SITE_NAME} — Blog`,
     description:
-      'Notes on frontend development, product decisions, and building useful interfaces.',
+      'Notes on AI tools, the docs teams trust, and the cost of getting either wrong.',
     url,
     author: personSchema(),
     publisher: publisherSchema(),

@@ -18,7 +18,7 @@ const dmMono = DM_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: `${SITE_NAME} — Frontend Developer`,
+  title: `${SITE_NAME} - Technical Customer Success Manager`,
   description: SITE_DESCRIPTION,
 };
 

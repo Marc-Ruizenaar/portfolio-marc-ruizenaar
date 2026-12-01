@@ -19,11 +19,11 @@ export function BlogIndex() {
               marginBottom: 0,
             }}
           >
-            Notes on building for the web
+            Notes
           </h1>
           <p className="blog-intro reveal">
-            Thoughts on frontend development, product decisions, and the craft of
-            shipping useful interfaces.
+            Writing on AI tools, the docs teams trust, and the cost of getting either
+            wrong.
           </p>
 
           <div className="posts-list">

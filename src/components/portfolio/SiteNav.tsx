@@ -59,8 +59,13 @@ export function SiteNav() {
             </a>
           </li>
           <li>
-            <a href="/#work" onClick={closeMenu}>
-              Work
+            <a href="/#results" onClick={closeMenu}>
+              Accounts
+            </a>
+          </li>
+          <li>
+            <a href="/#approach" onClick={closeMenu}>
+              Approach
             </a>
           </li>
           <li>

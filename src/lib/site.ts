@@ -7,7 +7,7 @@ export const SITE_URL =
     : 'https://marcruizenaar.com');
 
 export const SITE_DESCRIPTION =
-  'Frontend developer. Former agency owner, designer, and hackathon organizer, building with Next.js, React, Magento 2, and Shopify.';
+  'Technical Customer Success Manager. Onboarding, adoption, renewals, and expansion for e-commerce brands and developer tools. Current book above €1M ARR.';
 
 export const AUTHOR = {
   name: SITE_NAME,
